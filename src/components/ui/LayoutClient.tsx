@@ -8,7 +8,9 @@ export default function LayoutClient({children}: {children: React.ReactNode}) {
     <div className="flex min-h-screen w-full">
       <aside className="hidden md:flex md:flex-col w-60 shrink-0 border-r border-border/60 bg-elevate/40 backdrop-blur-xl supports-[backdrop-filter]:bg-elevate/30">
         <div className="h-16 flex items-center px-5 border-b border-border/50">
-          <span className="text-lg font-semibold tracking-tight">Finacify</span>
+          <span className="text-lg font-semibold tracking-tight">
+            Financify
+          </span>
         </div>
         <SidebarNav />
         <div className="mt-auto p-4 text-xs text-muted-foreground/70">
@@ -28,7 +30,7 @@ export default function LayoutClient({children}: {children: React.ReactNode}) {
             Menu
           </button>
           <Link href="/" className="md:hidden font-semibold">
-            SyNap
+            Financify
           </Link>
           <div className="ml-auto flex items-center gap-2">
             <ThemeToggle />
