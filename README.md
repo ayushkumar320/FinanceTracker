@@ -1,36 +1,103 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+<div align="center">
 
-## Getting Started
+# Financify
 
-First, run the development server:
+Unified Productivity + Finance dashboard. Track tasks, time, expenses, budgets & goals in one holistic cockpit.
+
+![Status](https://img.shields.io/badge/status-experimental-yellow) ![UI](https://img.shields.io/badge/UI-dark%20%2F%20light%20switchable-6366f1) ![Next.js](https://img.shields.io/badge/Next.js-15-black) ![React](https://img.shields.io/badge/React-19-149eca)
+
+</div>
+
+## ✨ Core Idea
+
+Professionals juggle fragmented tools for money and work. SyNap links financial signals with daily execution so you can:
+
+- See net worth, spending & focus metrics together.
+- Align tasks with budgeting & saving goals.
+- Reduce tool switching and decision fatigue.
+
+## 🧩 Current Preview (v0.1.0)
+
+Implemented:
+
+- Responsive shell with sidebar + mobile drawer.
+- Dark / light theme (persists to localStorage, system preference fallback).
+- Overview metrics, recent expenses list, tasks list, goals & budget progress mock widgets.
+- Lightweight sparkline + bar micro‑charts (SVG / CSS only).
+
+Planned next (not yet shipped):
+
+- Persistent data layer (Supabase / SQLite).
+- Task scheduling & time blocking.
+- Automated expense import (CSV / Plaid integration placeholder).
+- Smart budget recommendations.
+- Insights engine (anomaly detection & goal forecasting).
+
+## 🚀 Getting Started
+
+Install deps:
+
+```bash
+npm install
+```
+
+Run dev server:
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Visit: http://localhost:3000
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 🎨 Theming
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+`ThemeProvider` stores preference under `synap-theme`. CSS variable system drives tokens for colors, radii, elevation & states. Extend by adding new variables in `globals.css` and referencing via `var(--token)`.
 
-## Learn More
+## 🧱 Tech Stack
 
-To learn more about Next.js, take a look at the following resources:
+- Next.js App Router (15)
+- React 19
+- Tailwind CSS v4
+- Custom CSS variable design system
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 🧪 Testing Roadmap
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+To be added (Vitest + React Testing Library) once dynamic data flows exist.
 
-## Deploy on Vercel
+## 📂 Structure
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+```
+src/
+	app/
+	components/
+		theme/
+		ui/
+```
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## 🔐 Planned Security / Privacy
+
+- Local-first caching layer.
+- Encrypted secret handling for integrations.
+- Minimal scope OAuth tokens.
+
+## 🤝 Contributing
+
+PRs welcome after initial data persistence milestone. Until then please open issues with ideas.
+
+## 🗺️ Roadmap Snapshot
+
+- [ ] Data persistence (expenses, tasks, goals)
+- [ ] CRUD flows & forms
+- [ ] Imports & sync
+- [ ] Analytics & forecasting
+- [ ] Notifications / reminders
+
+## 📄 License
+
+Proprietary (evaluation). Will evaluate OSS license later.
+
+---
+
+Crafted to reduce cognitive overhead & surface compounding progress.
+
+— Team DuoDev
