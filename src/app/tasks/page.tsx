@@ -33,7 +33,9 @@ export default function TasksPage() {
           <select
             className="field"
             value={priority}
-            onChange={(e) => setPriority(e.target.value as "Low" | "Med" | "High")}
+            onChange={(e) =>
+              setPriority(e.target.value as "Low" | "Med" | "High")
+            }
           >
             <option>Low</option>
             <option>Med</option>

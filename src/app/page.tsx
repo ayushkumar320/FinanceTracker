@@ -138,7 +138,9 @@ export default function Home() {
               <select
                 className="field !py-1 !text-xs w-20"
                 value={taskPriority}
-                onChange={(e) => setTaskPriority(e.target.value as "Low" | "Med" | "High")}
+                onChange={(e) =>
+                  setTaskPriority(e.target.value as "Low" | "Med" | "High")
+                }
               >
                 <option>Low</option>
                 <option>Med</option>

@@ -46,9 +46,11 @@ export default function LayoutClient({children}: {children: React.ReactNode}) {
             document.getElementById("mobile-drawer")?.classList.add("hidden")
           }
         ></div>
-        <div className="relative w-64 h-full bg-elevate border-r border-border/60 flex flex-col">
+        <div className="relative w-64 h-full bg-background border-r border-border/60 flex flex-col">
           <div className="h-16 flex items-center px-5 border-b border-border/50 justify-between">
-            <span className="text-lg font-semibold tracking-tight">SyNap</span>
+            <span className="text-lg font-semibold tracking-tight">
+              Financify
+            </span>
             <button
               className="text-sm text-muted-foreground hover:text-foreground"
               onClick={() =>
